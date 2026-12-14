@@ -1,4 +1,4 @@
-# RSI Baselines
+# RSI-Efficiency
 
 Measure how much inference a task harness uses and how well it solves the task. This repository compares seven methods on five benchmarks using a fixed evaluation protocol. For each method and benchmark, it reports mean quality and mean tokens per complete episode.
 
