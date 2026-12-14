@@ -1,0 +1,60 @@
+{
+  "benchmarks/ifbench": {
+    "commit": "cd189a9c2889526d8af901d2103fd3e1ffcea6df",
+    "url": "https://github.com/allenai/IFBench"
+  },
+  "benchmarks/hotpotqa": {
+    "commit": "3635853403a8735609ee997664e1528f4480762a",
+    "url": "https://github.com/hotpotqa/hotpot"
+  },
+  "benchmarks/tau2-bench": {
+    "commit": "989d3285ae669e49503324bdb9981bf14fccedeb",
+    "url": "https://github.com/sierra-research/tau2-bench"
+  },
+  "benchmarks/appworld": {
+    "commit": "66ad8099e12188ece0d3fe45e661dbc01880813b",
+    "url": "https://github.com/StonyBrookNLP/appworld"
+  },
+  "harnesses/adaplanner": {
+    "commit": "dba187601500e7d91fee5fd786a455aaa7988677",
+    "url": "https://github.com/haotiansun14/AdaPlanner"
+  },
+  "harnesses/ircot": {
+    "commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+    "url": "https://github.com/StonyBrookNLP/ircot"
+  },
+  "methods/gepa": {
+    "commit": "8b0ce6cd99a234f6b74daf37558a2ac0ce18f975",
+    "url": "https://github.com/gepa-ai/gepa"
+  },
+  "methods/ace": {
+    "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+    "url": "https://github.com/ace-agent/ace"
+  },
+  "methods/rrsi": {
+    "commit": "be50316e1db05914068a973f322770ef08ed7ba1",
+    "url": "https://github.com/google-research/rrsi"
+  },
+  "methods/aflow": {
+    "commit": "3f457218fc716093fe53f6df8a5d5e6379d66346",
+    "url": "https://github.com/FoundationAgents/AFlow"
+  },
+  "methods/caveman": {
+    "commit": "4bf8898b31c93326a5e5d90999241a1c15b52ed2",
+    "url": "https://github.com/juliusbrussee/caveman"
+  },
+  "harnesses/recoma": {
+    "version": "0.0.4",
+    "url": "https://files.pythonhosted.org/packages/76/b7/4fba3d495d665f8a5648e8c77352a5a19db9fb6605e41a90a92947167d22/recoma-0.0.4-py3-none-any.whl",
+    "sha256": "c7bf72e8520c8432bd0ec608cf56742545e57c8d92e25377c13443e326db5de8"
+  },
+  "benchmarks/alfworld": {
+    "commit": "1558ba46d078279ecb4c5d33a6cdffc96714a2d2",
+    "url": "https://github.com/alfworld/alfworld",
+    "tag": "0.4.2"
+  },
+  "methods/harnessmm": {
+    "commit": "8c4ff0f98332fab2dca5916dee63970d87c554e6",
+    "url": "https://github.com/YuhuaJiang2002/HarnessMM"
+  }
+}

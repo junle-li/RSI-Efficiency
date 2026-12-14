@@ -1,0 +1,35 @@
+{
+  "source": "https://github.com/StonyBrookNLP/ircot/blob/3c1820f698eea5eeddb4fba3c56b64c961e063e4/prompts/hotpotqa/gold_with_2_distractors_context_cot_qa_codex.txt",
+  "source_sha256": "af56b51582a5fdbebf5a5d50ab95cefcb95d92986cf820774ccbaa897a71552f",
+  "read_prompt_args": {
+    "estimated_generation_length": 300,
+    "filter_by_key_values": {
+      "qid": [
+        "5ab92dba554299131ca422a2",
+        "5a7bbc50554299042af8f7d0",
+        "5add363c5542990dbb2f7dc8",
+        "5a835abe5542996488c2e426",
+        "5ae0185b55429942ec259c1b",
+        "5a790e7855429970f5fffe3d",
+        "5a754ab35542993748c89819",
+        "5a89c14f5542993b751ca98a",
+        "5abb14bd5542992ccd8e7f07",
+        "5a89d58755429946c8d6e9d9",
+        "5a88f9d55542995153361218",
+        "5a90620755429933b8a20508",
+        "5a77acab5542992a6e59df76",
+        "5abfb3435542990832d3a1c1",
+        "5a8f44ab5542992414482a25",
+        "5adfad0c554299603e41835a",
+        "5a7fc53555429969796c1b55",
+        "5a8ed9f355429917b4a5bddd",
+        "5ac2ada5554299657fa2900d",
+        "5a758ea55542992db9473680"
+      ]
+    },
+    "model_length_limit": 8000,
+    "order_by_key": "qid",
+    "shuffle": false
+  },
+  "rendered_sha256": "c41a2c5ee91f7b29c9bd5c97204d879d44e954162e5612fe9b2bdaa2cf86aa58"
+}

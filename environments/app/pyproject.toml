@@ -1,0 +1,18 @@
+[project]
+name = "rsi-appworld-runtime"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "appworld==0.1.3.post1",
+    "treelib",
+    "tenacity",
+    "sympy",
+    "jsonnet>=0.20,<1",
+    "diskcache",
+    "jinja2",
+    "openai>=1,<2",
+    "tiktoken>=0.7,<1",
+]
+
+[tool.uv]
+package = false

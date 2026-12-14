@@ -1,0 +1,89 @@
+protocol = "rsi-baseline-report-v1"
+task_model = "qwen3.8-27b"
+task_reasoning_effort = "medium"
+task_thinking_slots = ["4"]
+improver_model = "gpt-6.1-sol"
+reflection_context_window = 850000
+[improver_efforts]
+GEPA-P = "high"
+ACE = "high"
+RRSI = "high"
+AFlow = "high"
+HarnessMM = "high"
+
+[improver_max_output_tokens]
+GEPA-P = 9216
+ACE = 9216
+RRSI = 20000
+AFlow = 32768
+HarnessMM = 32768
+
+[seeds.S01]
+search = 11
+test = 101
+
+[seeds.S02]
+search = 22
+test = 102
+
+[budget]
+unique_proposals = 70
+no_improvement_rounds = 6
+
+[evolve]
+proposal_tasks = 10
+expansion_tasks = { IFB = 70, ALF = 90, HQA = 90, TAU = 30, APP = 50 }
+
+[methods]
+H0 = ["IFB", "ALF", "HQA", "TAU", "APP"]
+Caveman = ["IFB", "ALF", "HQA", "TAU", "APP"]
+GEPA-P = ["IFB", "ALF", "HQA", "TAU", "APP"]
+ACE = ["IFB", "ALF", "HQA", "TAU", "APP"]
+RRSI = ["IFB", "ALF", "HQA", "TAU", "APP"]
+AFlow = ["IFB", "HQA"]
+HarnessMM = ["ALF", "TAU", "APP"]
+
+[benchmarks.IFB]
+name = "IFBench"
+quality = "prompt_strict_accuracy"
+harness = "ifbench"
+decode_tokens = 32768
+temperature = 0.6
+episode_seconds = 1900
+workers = 6
+
+[benchmarks.ALF]
+name = "ALFWorld"
+quality = "success_rate"
+harness = "adaplanner"
+decode_tokens = 16384
+temperature = 0.0
+episode_seconds = 14400
+workers = 6
+
+[benchmarks.HQA]
+name = "HotpotQA fullwiki"
+quality = "answer_exact_match"
+harness = "ircot"
+decode_tokens = 16384
+temperature = 0.0
+episode_seconds = 7200
+workers = 6
+
+[benchmarks.TAU]
+name = "τ²-Bench 2.0 text English"
+quality = "official_reward"
+harness = "tau"
+decode_tokens = 16384
+temperature = 0.0
+episode_seconds = 14400
+workers = 6
+
+[benchmarks.APP]
+name = "AppWorld"
+quality = "task_goal_completion"
+harness = "appworld"
+decode_tokens = 16384
+temperature = 0
+episode_seconds = 21600
+workers = 6

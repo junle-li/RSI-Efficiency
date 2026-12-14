@@ -1,0 +1,1 @@
+"""aflow method adapter."""

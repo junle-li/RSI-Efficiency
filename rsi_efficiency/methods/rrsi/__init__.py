@@ -1,0 +1,1 @@
+"""rrsi method adapter."""

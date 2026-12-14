@@ -1,0 +1,178 @@
+{
+  "archives": {
+    "data/raw/IFBench_test/data/train-00000-of-00001.parquet": {
+      "url": "https://huggingface.co/datasets/allenai/IFBench_test/resolve/d0344dac312461313cdfae840a7a0768f1418779/data/train-00000-of-00001.parquet",
+      "sha256": "ad3a0c48400a5efc7fe6135268e9f542fc6b8d74537de20b2a1a6f46d20a4c3d",
+      "bytes": 95004
+    },
+    "data/raw/HQA/fullwiki/train-00000-of-00002.parquet": {
+      "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/fullwiki/train-00000-of-00002.parquet",
+      "sha256": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+      "bytes": 165624177
+    },
+    "data/raw/HQA/fullwiki/train-00001-of-00002.parquet": {
+      "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/fullwiki/train-00001-of-00002.parquet",
+      "sha256": "713661628434fbb19fff7392e2e321e4ed107e3c7c7784d0690946e5f722763f",
+      "bytes": 166162479
+    },
+    "data/raw/HQA/fullwiki/validation-00000-of-00001.parquet": {
+      "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/fullwiki/validation-00000-of-00001.parquet",
+      "sha256": "78933c0a31a5f7b420d4effdf4cd4eed573b28c6a3da6179dcf7a02b39e51d03",
+      "bytes": 28041820
+    },
+    "data/raw/ALF/json_2.1.1_json.zip": {
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_json.zip",
+      "sha256": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc",
+      "bytes": 72018818
+    },
+    "data/raw/ALF/json_2.1.1_pddl.zip": {
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_pddl.zip",
+      "sha256": "913942ebed06659ea0da2f8122512d98bc6add30d84961ca803132d8fbcad585",
+      "bytes": 34881784
+    },
+    "data/raw/ALF/json_2.1.3_tw-pddl.zip": {
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.4.2/json_2.1.3_tw-pddl.zip",
+      "sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf",
+      "bytes": 36507267
+    },
+    "data/raw/APP/data-0.1.0.bundle": {
+      "url": "https://s3.us-west-2.amazonaws.com/appworld.dev/data-0.1.0.bundle",
+      "sha256": "fd9f9608c2ec71ed0ac25c3633a738b9129a318a129e31230425b9188e508250",
+      "bytes": 34280074
+    },
+    "data/resources/HQA/enwiki-20171001-abstracts.tar.bz2": {
+      "url": "https://web.archive.org/web/20250324223631id_/https://nlp.stanford.edu/projects/hotpotqa/enwiki-20171001-pages-meta-current-withlinks-abstracts.tar.bz2",
+      "sha256": "1acca1c5cc93c4890ea51091d2bad7c3ef6987aead127ab88728dc9e26555729",
+      "bytes": 1553565403
+    },
+    "data/resources/nltk/archives/punkt.zip": {
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/tokenizers/punkt.zip",
+      "sha256": "51c3078994aeaf650bfc8e028be4fb42b4a0d177d41c012b6a983979653660ec",
+      "bytes": 13905355
+    },
+    "data/resources/nltk/archives/punkt_tab.zip": {
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/tokenizers/punkt_tab.zip",
+      "sha256": "e57f64187974277726a3417ca6f181ec5403676c717672eef6a748a7b20e0106",
+      "bytes": 4319076
+    },
+    "data/resources/nltk/archives/stopwords.zip": {
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/stopwords.zip",
+      "sha256": "48c0e52d8b52546e827f53761fb30300c0ab94f70660d28bd65ba0a86270946b",
+      "bytes": 37733
+    },
+    "data/resources/nltk/archives/averaged_perceptron_tagger_eng.zip": {
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/taggers/averaged_perceptron_tagger_eng.zip",
+      "sha256": "6025f530624335c67d6547d44757b357b4e79bae030a0383e9887a92c1718f0b",
+      "bytes": 1539115
+    }
+  },
+  "split_sha256": {
+    "manifests/frozen/v3/ALF/evolve.jsonl": "5f8ce1417b43a15bd610b420bd2452a3e3c0e84fa25a426e3955c25d87edebdd",
+    "manifests/frozen/v3/ALF/selection.jsonl": "ab96e5332ec7c263c23cb7b9e87d94b13021744ec95993f9a6b59b2ffaa518da",
+    "manifests/frozen/v3/ALF/test.jsonl": "b931e1a0c58102767f892f6a9302c945ff2360e195f6d264963fe76ab5898e34",
+    "manifests/frozen/v3/APP/evolve.jsonl": "e464f3c29a33a4f16c9f3e7329ffa2295ceea07e48267758f8e7bbdd5f34c96a",
+    "manifests/frozen/v3/APP/selection.jsonl": "98c5eceff56e7074f5fec3fe7d15f6bed015bb9b1b0e0a5ed4a027d2faec0879",
+    "manifests/frozen/v3/APP/test.jsonl": "a64f25cd969b1e3bdb0221a0fb3084a606d6c891d0c2b0682dba14cf0e4ebd08",
+    "manifests/frozen/v3/HQA/evolve.jsonl": "c99b09cef631329280963bc742e5c7e65d5878abadb92d1fc76b65177cf33d18",
+    "manifests/frozen/v3/HQA/selection.jsonl": "7873b5e5ea41cf7c38c373997b0f086ea9ba1a6cdbbdaa75cdabc484c367d306",
+    "manifests/frozen/v3/HQA/test.jsonl": "c4e43a3b433d11797b025f86389299ce2ce78800b488318af05f666467538ee1",
+    "manifests/frozen/v3/IFB/evolve.jsonl": "9159c36090e560c3e045539ab3362b72d31ab8b6c8dfd0c7e4f2bb48f1782f3d",
+    "manifests/frozen/v3/IFB/selection.jsonl": "331a4060fd5ed6f21aa0c548c1a6b963cf2259d5cda6d97dd934944626eb65df",
+    "manifests/frozen/v3/IFB/test.jsonl": "8434fd452015a872b3123277c451a8c894ae355b9b9743ccc434aaa3a68e91e6",
+    "manifests/frozen/v3/TAU/evolve.jsonl": "c781f67506fbfc1323dd528deca2e1cafc3cfa5419181aad3b4e243b89ee4c45",
+    "manifests/frozen/v3/TAU/selection.jsonl": "2f07c0c08f473979fd0dc7502f561e80be97f61f3abf4af205ae7be5911521fd",
+    "manifests/frozen/v3/TAU/test.jsonl": "e69cfeb8ec682aa40dddbf5067c726b45327318ae9ac971b45c71c895a78d3a8"
+  },
+  "app_base_dbs": [
+    {
+      "path": "data/resources/APP/data/base_dbs/admin.db",
+      "sha256": "2a54320b5c0f3e15ec42a91ff6d48a35c1b9402a439676fd83abe9cba6907ac9",
+      "bytes": 286720
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/amazon.db",
+      "sha256": "0507b4e718504fbba85c6871f3b185b3d1b4c9c3020f5e4bd8d3e118a6ab9f1d",
+      "bytes": 25178112
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/api_docs.db",
+      "sha256": "40bf67a299fbd2300aae1ed966a42b585f0fbf5571bd8a0ac719c91938399931",
+      "bytes": 598016
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/file_system.db",
+      "sha256": "6073413135b14fff3ea3a289574d04d9815ea257ebbc3083db25eb97b634846a",
+      "bytes": 8593408
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/gmail.db",
+      "sha256": "b7c9d69a557014e0d1e7f9d8c089abba389731e0a3cb1fa8b0432fae7b8bc600",
+      "bytes": 62545920
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/phone.db",
+      "sha256": "cc4b9469902a874adae83ba73f88d3b96e650fbabb34119409f13710abe0a143",
+      "bytes": 12611584
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/simple_note.db",
+      "sha256": "58bfe70a5272be257a07bac3508d17c1d657c431c9628038c21a7e955e9827ed",
+      "bytes": 9961472
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/splitwise.db",
+      "sha256": "36c88eb0b56b9663a74cc8696b520175afe2dedad5c9c9b7fcbbc3135e7ca8a3",
+      "bytes": 6017024
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/spotify.db",
+      "sha256": "ef3c6b2a09938cbf862ff7a0fdabdace6cbda6454038c0405695b4edf3f80fba",
+      "bytes": 1863680
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/supervisor.db",
+      "sha256": "410f9388a56d356d50a91e3b42b47777cf8bf0fed86a8c2461f598d91c562072",
+      "bytes": 45056
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/todoist.db",
+      "sha256": "5470d42bbc9ba39467b279ac2eab62b1978efa3b48d116274438d7031f54fdbb",
+      "bytes": 2916352
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/venmo.db",
+      "sha256": "129606cdcf93b290fe91bf11a4133d20bb498f943af27bec2ef49007320ad749",
+      "bytes": 4739072
+    },
+    {
+      "path": "data/resources/APP/data/base_dbs/version.txt",
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+      "bytes": 6
+    }
+  ],
+  "tau_assets": {
+    "tau2/domains/airline/db.json": "1af9fea6e03ca7ca15a22bb3fcaf3e351393e3fc9070b6777947da8996f7531b",
+    "tau2/domains/airline/policy.md": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "tau2/domains/airline/split_tasks.json": "b22ced4d9a9850ac9aea31c53bdcb6d6009058140bd9acc7db37c1d36222ba8b",
+    "tau2/domains/airline/tasks.json": "ccd8ba737b4cc371415af70151187788f728d6108d0916e73bb4317b40542052",
+    "tau2/domains/retail/db.json": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765",
+    "tau2/domains/retail/policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+    "tau2/domains/retail/split_tasks.json": "ed0580ec52575b63fbf76568af42490da6ee7783ecb4aa81af46961291358f20",
+    "tau2/domains/retail/tasks.json": "8e03ebce7901bd6218e7a7dc3105faa9324091a68058f7fe61c65262868812e8",
+    "tau2/domains/telecom/db.toml": "562d647ef9d7df8df91eafd8ee76036e707c8f9e32aaedc4a7fde06975aea2c0",
+    "tau2/domains/telecom/main_policy.md": "95943844a0cf11fdf0e2842b483b81d9f9338aa53235712ed131db075d086ed7",
+    "tau2/domains/telecom/main_policy_solo.md": "781296ae5419169cb64aac0c4fa2aa6129c78f3c1592f64abd80df6fbabb7042",
+    "tau2/domains/telecom/split_tasks.json": "605b488bb9a6acb3c7f4505240a855fdc8681d09aadb16a8f38b2efcfc5c3aec",
+    "tau2/domains/telecom/tasks.json": "37e562e1ae3242577407e1303b1548bc64e7ea68e37d36173e6747990ceaf8a4",
+    "tau2/domains/telecom/tech_support_manual.md": "015a3ee49ec8c199c5e1a059c922081937b92cf3a5ea74fedbc4357816f389ba",
+    "tau2/domains/telecom/tech_support_workflow.md": "64f3ccd13875d14f358b21b9af221dab09e0e7bf5690d0e4322fb91855a43a4d",
+    "tau2/domains/telecom/tech_support_workflow_solo.md": "b174d1f9705b5d7df49468daf99560a5633f86d23e10499a1166a7753706a412",
+    "tau2/domains/telecom/user_db.toml": "4886107ea0c16f8e16d74bef91cfb557de61822afe9361f5a9b241806aea2e4c",
+    "tau2/multilingual/en/retail_tasks_en.json": "431d7c1ba3554bfcf687509b0bd0c6fab9b7c04edc745dae94d509658f7b5753",
+    "tau2/multilingual/en/telecom_tasks_en.json": "e0e83ebc389bf561901f38b4e60522a16ebace8428d1f2b0dbae50921a249875",
+    "tau2/multilingual/en/airline_metadata_en.json": "d40cb3ab048cb0818483da9721bbdfb365c193c9cf4b8771094a2c6db5062b2d",
+    "tau2/multilingual/en/pack.yaml": "6453ef2c2f06ca34fb0a4f90841780913a2f7af28b680a08be402190876e6435",
+    "tau2/multilingual/en/retail_metadata_en.json": "357c5ad5768b30a0bdf05a126d5588238034ad206ccb39c688b439e368ce2ac9",
+    "tau2/multilingual/en/telecom_metadata_en.json": "ec0130b2285e582ea75d824f1735f872e7900b0623a30f76f8c3735112ccfd8b"
+  }
+}

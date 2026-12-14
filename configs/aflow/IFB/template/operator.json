@@ -1,0 +1,36 @@
+{
+  "native": {
+    "interface": "op.native() -> Messages",
+    "description": "Current owner public messages as list[dict], including original bytes and roles.",
+    "logical_role": null,
+    "state_effect": "Public per-decision transform only.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "hint": {
+    "interface": "op.hint(messages: Messages, instruction: str) -> Messages",
+    "description": "Attach short text to the request, preserving native tool results. Use prompt_custom.NAME for new instruction strings.",
+    "logical_role": null,
+    "state_effect": "Public per-decision transform only.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "explicit_format": {
+    "interface": "op.explicit_format(messages: Messages) -> str",
+    "description": "Returns 'options', 'layout' or '' for ambiguity. Zero tokens.",
+    "logical_role": null,
+    "state_effect": "Public per-decision transform only.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "generation": {
+    "interface": "op.generation(messages: Messages) -> Decision",
+    "description": "Return the generation generation request for the owner to parse and continue. Exactly one terminal operator per native decision.",
+    "logical_role": "task",
+    "state_effect": "No direct environment access. Native owner receives the selected provider response.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "constraints": {
+    "interface": "op.constraints(messages) returns a list of public tags: length_floor, explanation, count, lexical, structure, answer_only. Tags can overlap."
+  },
+  "answer_path": {
+    "interface": "op.answer_path(messages, path) selects native, direct, counted, structured or developed before generation. Preserve full question and output cap."
+  }
+}

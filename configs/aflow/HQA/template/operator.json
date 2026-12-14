@@ -1,0 +1,57 @@
+{
+  "native": {
+    "interface": "op.native() -> Messages",
+    "description": "Current owner public messages as list[dict], including original bytes and roles.",
+    "logical_role": null,
+    "state_effect": "Public per-decision transform only.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "hint": {
+    "interface": "op.hint(messages: Messages, instruction: str) -> Messages",
+    "description": "Attach short text to the request, preserving native tool results. Use prompt_custom.NAME for new instruction strings.",
+    "logical_role": null,
+    "state_effect": "Public per-decision transform only.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "evidence_view": {
+    "interface": "op.evidence_view(messages: Messages) -> Messages",
+    "description": "Remove consecutive exact duplicate titled paragraphs, preserving their first occurrence per example.",
+    "logical_role": null,
+    "state_effect": "Public per-decision transform only.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "review": {
+    "interface": "op.review(messages: Messages, instruction: str) -> str",
+    "description": "Additional real TASK completion on this public context. Returns visible text only; no tool execution. Up to two per decision.",
+    "logical_role": "task",
+    "state_effect": "No direct environment access. Native owner receives the selected provider response.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "reasoning": {
+    "interface": "op.reasoning(messages: Messages) -> Decision",
+    "description": "Return the reasoning generation request for the owner to parse and continue. Exactly one terminal operator per native decision.",
+    "logical_role": "task",
+    "state_effect": "No direct environment access. Native owner receives the selected provider response.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "final": {
+    "interface": "op.final(messages: Messages) -> Decision",
+    "description": "Return the final generation request for the owner to parse and continue. Exactly one terminal operator per native decision.",
+    "logical_role": "task",
+    "state_effect": "No direct environment access. Native owner receives the selected provider response.",
+    "errors": "Invalid input raises a recorded graph error."
+  },
+  "focus_evidence": {
+    "interface": "op.focus_evidence(messages, state, events) -> Messages",
+    "description": "Order current retrieved paragraphs using entities in the public question, accepted sentences and paragraph bodies. Preserve every paragraph, both sides of a comparison and the native continuation instructions.",
+    "logical_role": null,
+    "state_effect": "Pure public decision view. Cost belongs to the following TASK request.",
+    "errors": "Full native view on insufficient public evidence."
+  },
+  "context": {
+    "interface": "op.context(examples, paragraphs) selects ordered lists of unique zero-based IDs from op.state['example_count'] and op.state['paragraphs']; None retains all. Use as the argument of op.reasoning or op.final. Paragraphs in state are actual retrieved strings."
+  },
+  "finish_after": {
+    "interface": "op.finish_after(view, n) inside op.reasoning sets this hop's exit condition: after this reasoning call, if at least n sentences are accepted, take native final. n must be an integer 1..10. Otherwise native exit applies."
+  }
+}

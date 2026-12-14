@@ -1,0 +1,495 @@
+{
+  "protocol": "rsi-baseline-report-v1",
+  "cells": {
+    "H0/IFB": {
+      "method_source": "rsi_efficiency/h0/ifbench.py",
+      "h0_source": "rsi_efficiency/h0/ifbench.py",
+      "harness": "rsi_efficiency/h0/ifbench.py",
+      "official_entrypoint": "IFBench generate_response and strict grader",
+      "upstream": [
+        "benchmarks/ifbench"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/IFB/evolve.jsonl",
+        "selection": "manifests/frozen/v3/IFB/selection.jsonl",
+        "test": "manifests/frozen/v3/IFB/test.jsonl"
+      }
+    },
+    "H0/ALF": {
+      "method_source": "rsi_efficiency/h0/adaplanner.py",
+      "h0_source": "rsi_efficiency/h0/adaplanner.py",
+      "harness": "rsi_efficiency/h0/adaplanner.py",
+      "official_entrypoint": "AdaPlanner with bound TextWorld actions, terminal 50th action and official won scoring",
+      "upstream": [
+        "harnesses/adaplanner",
+        "benchmarks/alfworld"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/ALF/evolve.jsonl",
+        "selection": "manifests/frozen/v3/ALF/selection.jsonl",
+        "test": "manifests/frozen/v3/ALF/test.jsonl"
+      }
+    },
+    "H0/HQA": {
+      "method_source": "rsi_efficiency/h0/ircot.py",
+      "h0_source": "rsi_efficiency/h0/ircot.py",
+      "harness": "rsi_efficiency/h0/ircot.py",
+      "official_entrypoint": "IRCoT chat-v2 and HotpotQA exact match",
+      "upstream": [
+        "harnesses/ircot",
+        "benchmarks/hotpotqa"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/HQA/evolve.jsonl",
+        "selection": "manifests/frozen/v3/HQA/selection.jsonl",
+        "test": "manifests/frozen/v3/HQA/test.jsonl"
+      }
+    },
+    "H0/TAU": {
+      "method_source": "rsi_efficiency/h0/tau.py",
+      "h0_source": "rsi_efficiency/h0/tau.py",
+      "harness": "rsi_efficiency/h0/tau.py",
+      "official_entrypoint": "τ²-Bench text LLMAgent and native reward_basis",
+      "upstream": [
+        "benchmarks/tau2-bench"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/TAU/evolve.jsonl",
+        "selection": "manifests/frozen/v3/TAU/selection.jsonl",
+        "test": "manifests/frozen/v3/TAU/test.jsonl"
+      }
+    },
+    "H0/APP": {
+      "method_source": "rsi_efficiency/h0/appworld.py",
+      "h0_source": "rsi_efficiency/h0/appworld.py",
+      "harness": "rsi_efficiency/h0/appworld.py",
+      "official_entrypoint": "AppWorld ReCoMa ReAct and official TestTracker",
+      "port": "Role-aware ReAct chat with shared TASK routing and episode accounting",
+      "upstream": [
+        "benchmarks/appworld",
+        "harnesses/recoma"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/APP/evolve.jsonl",
+        "selection": "manifests/frozen/v3/APP/selection.jsonl",
+        "test": "manifests/frozen/v3/APP/test.jsonl"
+      }
+    },
+    "Caveman/IFB": {
+      "method_source": "rsi_efficiency/methods/candidate.py",
+      "h0_source": "rsi_efficiency/h0/ifbench.py",
+      "harness": "rsi_efficiency/h0/ifbench.py",
+      "official_entrypoint": "IFBench generate_response and strict grader",
+      "upstream": [
+        "benchmarks/ifbench",
+        "methods/caveman"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/IFB/evolve.jsonl",
+        "selection": "manifests/frozen/v3/IFB/selection.jsonl",
+        "test": "manifests/frozen/v3/IFB/test.jsonl"
+      },
+      "port": "Full Caveman skill on every task-role call through the native H0 harness"
+    },
+    "Caveman/ALF": {
+      "method_source": "rsi_efficiency/methods/candidate.py",
+      "h0_source": "rsi_efficiency/h0/adaplanner.py",
+      "harness": "rsi_efficiency/h0/adaplanner.py",
+      "official_entrypoint": "AdaPlanner with bound TextWorld actions, terminal 50th action and official won scoring",
+      "upstream": [
+        "harnesses/adaplanner",
+        "methods/caveman",
+        "benchmarks/alfworld"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/ALF/evolve.jsonl",
+        "selection": "manifests/frozen/v3/ALF/selection.jsonl",
+        "test": "manifests/frozen/v3/ALF/test.jsonl"
+      },
+      "port": "Full Caveman skill on every task-role call through the native H0 harness"
+    },
+    "Caveman/HQA": {
+      "method_source": "rsi_efficiency/methods/candidate.py",
+      "h0_source": "rsi_efficiency/h0/ircot.py",
+      "harness": "rsi_efficiency/h0/ircot.py",
+      "official_entrypoint": "IRCoT chat-v2 and HotpotQA exact match",
+      "upstream": [
+        "harnesses/ircot",
+        "benchmarks/hotpotqa",
+        "methods/caveman"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/HQA/evolve.jsonl",
+        "selection": "manifests/frozen/v3/HQA/selection.jsonl",
+        "test": "manifests/frozen/v3/HQA/test.jsonl"
+      },
+      "port": "Full Caveman skill on every task-role call through the native H0 harness"
+    },
+    "Caveman/TAU": {
+      "method_source": "rsi_efficiency/methods/candidate.py",
+      "h0_source": "rsi_efficiency/h0/tau.py",
+      "harness": "rsi_efficiency/h0/tau.py",
+      "official_entrypoint": "τ²-Bench text LLMAgent and native reward_basis",
+      "upstream": [
+        "benchmarks/tau2-bench",
+        "methods/caveman"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/TAU/evolve.jsonl",
+        "selection": "manifests/frozen/v3/TAU/selection.jsonl",
+        "test": "manifests/frozen/v3/TAU/test.jsonl"
+      },
+      "port": "Full Caveman skill on every task-role call through the native H0 harness"
+    },
+    "Caveman/APP": {
+      "method_source": "rsi_efficiency/methods/candidate.py",
+      "h0_source": "rsi_efficiency/h0/appworld.py",
+      "harness": "rsi_efficiency/h0/appworld.py",
+      "official_entrypoint": "AppWorld ReCoMa ReAct and official TestTracker",
+      "upstream": [
+        "benchmarks/appworld",
+        "harnesses/recoma",
+        "methods/caveman"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/APP/evolve.jsonl",
+        "selection": "manifests/frozen/v3/APP/selection.jsonl",
+        "test": "manifests/frozen/v3/APP/test.jsonl"
+      },
+      "port": "Full Caveman skill on every task-role call through the native H0 harness"
+    },
+    "GEPA-P/IFB": {
+      "method_source": "rsi_efficiency/methods/gepa_p/search.py",
+      "h0_source": "rsi_efficiency/h0/ifbench.py",
+      "harness": "rsi_efficiency/h0/ifbench.py",
+      "official_entrypoint": "IFBench generate_response and strict grader",
+      "upstream": [
+        "benchmarks/ifbench",
+        "methods/gepa"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/IFB/evolve.jsonl",
+        "selection": "manifests/frozen/v3/IFB/selection.jsonl",
+        "test": "manifests/frozen/v3/IFB/test.jsonl"
+      },
+      "port": "Single instruction with native GEPA frequency-weighted parents on measured per-task fronts, paired evolve rounds and frozen final selection"
+    },
+    "GEPA-P/ALF": {
+      "method_source": "rsi_efficiency/methods/gepa_p/search.py",
+      "h0_source": "rsi_efficiency/h0/adaplanner.py",
+      "harness": "rsi_efficiency/h0/adaplanner.py",
+      "official_entrypoint": "AdaPlanner with bound TextWorld actions, terminal 50th action and official won scoring",
+      "upstream": [
+        "harnesses/adaplanner",
+        "methods/gepa",
+        "benchmarks/alfworld"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/ALF/evolve.jsonl",
+        "selection": "manifests/frozen/v3/ALF/selection.jsonl",
+        "test": "manifests/frozen/v3/ALF/test.jsonl"
+      },
+      "port": "Single instruction with native GEPA frequency-weighted parents on measured per-task fronts, paired evolve rounds and frozen final selection"
+    },
+    "GEPA-P/HQA": {
+      "method_source": "rsi_efficiency/methods/gepa_p/search.py",
+      "h0_source": "rsi_efficiency/h0/ircot.py",
+      "harness": "rsi_efficiency/h0/ircot.py",
+      "official_entrypoint": "IRCoT chat-v2 and HotpotQA exact match",
+      "upstream": [
+        "harnesses/ircot",
+        "benchmarks/hotpotqa",
+        "methods/gepa"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/HQA/evolve.jsonl",
+        "selection": "manifests/frozen/v3/HQA/selection.jsonl",
+        "test": "manifests/frozen/v3/HQA/test.jsonl"
+      },
+      "port": "Single instruction with native GEPA frequency-weighted parents on measured per-task fronts, paired evolve rounds and frozen final selection"
+    },
+    "GEPA-P/TAU": {
+      "method_source": "rsi_efficiency/methods/gepa_p/search.py",
+      "h0_source": "rsi_efficiency/h0/tau.py",
+      "harness": "rsi_efficiency/h0/tau.py",
+      "official_entrypoint": "τ²-Bench text LLMAgent and native reward_basis",
+      "upstream": [
+        "benchmarks/tau2-bench",
+        "methods/gepa"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/TAU/evolve.jsonl",
+        "selection": "manifests/frozen/v3/TAU/selection.jsonl",
+        "test": "manifests/frozen/v3/TAU/test.jsonl"
+      },
+      "port": "Single instruction with native GEPA frequency-weighted parents on measured per-task fronts, paired evolve rounds and frozen final selection"
+    },
+    "GEPA-P/APP": {
+      "method_source": "rsi_efficiency/methods/gepa_p/search.py",
+      "h0_source": "rsi_efficiency/h0/appworld.py",
+      "harness": "rsi_efficiency/h0/appworld.py",
+      "official_entrypoint": "AppWorld ReCoMa ReAct and official TestTracker",
+      "upstream": [
+        "benchmarks/appworld",
+        "harnesses/recoma",
+        "methods/gepa"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/APP/evolve.jsonl",
+        "selection": "manifests/frozen/v3/APP/selection.jsonl",
+        "test": "manifests/frozen/v3/APP/test.jsonl"
+      },
+      "port": "Single instruction with native GEPA frequency-weighted parents on measured per-task fronts, paired evolve rounds and frozen final selection"
+    },
+    "ACE/IFB": {
+      "method_source": "rsi_efficiency/methods/ace.py",
+      "h0_source": "rsi_efficiency/h0/ifbench.py",
+      "harness": "rsi_efficiency/h0/ifbench.py",
+      "official_entrypoint": "IFBench generate_response and strict grader",
+      "upstream": [
+        "benchmarks/ifbench",
+        "methods/ace"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/IFB/evolve.jsonl",
+        "selection": "manifests/frozen/v3/IFB/selection.jsonl",
+        "test": "manifests/frozen/v3/IFB/test.jsonl"
+      },
+      "port": "Native Generator, Reflector and single-edit Curator with paired evolve rounds, accepted playbook inheritance and frozen final selection"
+    },
+    "ACE/ALF": {
+      "method_source": "rsi_efficiency/methods/ace.py",
+      "h0_source": "rsi_efficiency/h0/adaplanner.py",
+      "harness": "rsi_efficiency/h0/adaplanner.py",
+      "official_entrypoint": "AdaPlanner with bound TextWorld actions, terminal 50th action and official won scoring",
+      "upstream": [
+        "harnesses/adaplanner",
+        "methods/ace",
+        "benchmarks/alfworld"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/ALF/evolve.jsonl",
+        "selection": "manifests/frozen/v3/ALF/selection.jsonl",
+        "test": "manifests/frozen/v3/ALF/test.jsonl"
+      },
+      "port": "Native Generator, Reflector and single-edit Curator with paired evolve rounds, accepted playbook inheritance and frozen final selection"
+    },
+    "ACE/HQA": {
+      "method_source": "rsi_efficiency/methods/ace.py",
+      "h0_source": "rsi_efficiency/h0/ircot.py",
+      "harness": "rsi_efficiency/h0/ircot.py",
+      "official_entrypoint": "IRCoT chat-v2 and HotpotQA exact match",
+      "upstream": [
+        "harnesses/ircot",
+        "benchmarks/hotpotqa",
+        "methods/ace"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/HQA/evolve.jsonl",
+        "selection": "manifests/frozen/v3/HQA/selection.jsonl",
+        "test": "manifests/frozen/v3/HQA/test.jsonl"
+      },
+      "port": "Native Generator, Reflector and single-edit Curator with paired evolve rounds, accepted playbook inheritance and frozen final selection"
+    },
+    "ACE/TAU": {
+      "method_source": "rsi_efficiency/methods/ace.py",
+      "h0_source": "rsi_efficiency/h0/tau.py",
+      "harness": "rsi_efficiency/h0/tau.py",
+      "official_entrypoint": "τ²-Bench text LLMAgent and native reward_basis",
+      "upstream": [
+        "benchmarks/tau2-bench",
+        "methods/ace"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/TAU/evolve.jsonl",
+        "selection": "manifests/frozen/v3/TAU/selection.jsonl",
+        "test": "manifests/frozen/v3/TAU/test.jsonl"
+      },
+      "port": "Native Generator, Reflector and single-edit Curator with paired evolve rounds, accepted playbook inheritance and frozen final selection"
+    },
+    "ACE/APP": {
+      "method_source": "rsi_efficiency/methods/ace.py",
+      "h0_source": "rsi_efficiency/h0/appworld.py",
+      "harness": "rsi_efficiency/h0/appworld.py",
+      "official_entrypoint": "AppWorld ReCoMa ReAct and official TestTracker",
+      "upstream": [
+        "benchmarks/appworld",
+        "harnesses/recoma",
+        "methods/ace"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/APP/evolve.jsonl",
+        "selection": "manifests/frozen/v3/APP/selection.jsonl",
+        "test": "manifests/frozen/v3/APP/test.jsonl"
+      },
+      "port": "Native Generator, Reflector and single-edit Curator with paired evolve rounds, accepted playbook inheritance and frozen final selection"
+    },
+    "RRSI/IFB": {
+      "method_source": "rsi_efficiency/methods/rrsi/search.py",
+      "h0_source": "rsi_efficiency/h0/ifbench.py",
+      "harness": "rsi_efficiency/h0/ifbench.py",
+      "official_entrypoint": "IFBench generate_response and strict grader",
+      "upstream": [
+        "benchmarks/ifbench",
+        "methods/rrsi"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/IFB/evolve.jsonl",
+        "selection": "manifests/frozen/v3/IFB/selection.jsonl",
+        "test": "manifests/frozen/v3/IFB/test.jsonl"
+      },
+      "formal_config": "configs/rrsi/IFB/search.json"
+    },
+    "RRSI/ALF": {
+      "method_source": "rsi_efficiency/methods/rrsi/search.py",
+      "h0_source": "rsi_efficiency/h0/adaplanner.py",
+      "harness": "rsi_efficiency/h0/adaplanner.py",
+      "official_entrypoint": "AdaPlanner with bound TextWorld actions, terminal 50th action and official won scoring",
+      "upstream": [
+        "harnesses/adaplanner",
+        "methods/rrsi",
+        "benchmarks/alfworld"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/ALF/evolve.jsonl",
+        "selection": "manifests/frozen/v3/ALF/selection.jsonl",
+        "test": "manifests/frozen/v3/ALF/test.jsonl"
+      },
+      "formal_config": "configs/rrsi/ALF/search.json"
+    },
+    "RRSI/HQA": {
+      "method_source": "rsi_efficiency/methods/rrsi/search.py",
+      "h0_source": "rsi_efficiency/h0/ircot.py",
+      "harness": "rsi_efficiency/h0/ircot.py",
+      "official_entrypoint": "IRCoT chat-v2 and HotpotQA exact match",
+      "upstream": [
+        "harnesses/ircot",
+        "benchmarks/hotpotqa",
+        "methods/rrsi"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/HQA/evolve.jsonl",
+        "selection": "manifests/frozen/v3/HQA/selection.jsonl",
+        "test": "manifests/frozen/v3/HQA/test.jsonl"
+      },
+      "formal_config": "configs/rrsi/HQA/search.json"
+    },
+    "RRSI/TAU": {
+      "method_source": "rsi_efficiency/methods/rrsi/search.py",
+      "h0_source": "rsi_efficiency/h0/tau.py",
+      "harness": "rsi_efficiency/h0/tau.py",
+      "official_entrypoint": "τ²-Bench text LLMAgent and native reward_basis",
+      "upstream": [
+        "benchmarks/tau2-bench",
+        "methods/rrsi"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/TAU/evolve.jsonl",
+        "selection": "manifests/frozen/v3/TAU/selection.jsonl",
+        "test": "manifests/frozen/v3/TAU/test.jsonl"
+      },
+      "formal_config": "configs/rrsi/TAU/search.json"
+    },
+    "RRSI/APP": {
+      "method_source": "rsi_efficiency/methods/rrsi/search.py",
+      "h0_source": "rsi_efficiency/h0/appworld.py",
+      "harness": "rsi_efficiency/h0/appworld.py",
+      "official_entrypoint": "AppWorld ReCoMa ReAct and official TestTracker",
+      "upstream": [
+        "benchmarks/appworld",
+        "harnesses/recoma",
+        "methods/rrsi"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/APP/evolve.jsonl",
+        "selection": "manifests/frozen/v3/APP/selection.jsonl",
+        "test": "manifests/frozen/v3/APP/test.jsonl"
+      },
+      "formal_config": "configs/rrsi/APP/search.json"
+    },
+    "AFlow/IFB": {
+      "method_source": "rsi_efficiency/methods/aflow/search.py",
+      "h0_source": "rsi_efficiency/h0/ifbench.py",
+      "harness": "rsi_efficiency/h0/ifbench.py",
+      "official_entrypoint": "IFBench generate_response and strict grader",
+      "upstream": [
+        "benchmarks/ifbench",
+        "methods/aflow"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/IFB/evolve.jsonl",
+        "selection": "manifests/frozen/v3/IFB/selection.jsonl",
+        "test": "manifests/frozen/v3/IFB/test.jsonl"
+      },
+      "formal_config": "configs/aflow/IFB/template/operator.json"
+    },
+    "AFlow/HQA": {
+      "method_source": "rsi_efficiency/methods/aflow/search.py",
+      "h0_source": "rsi_efficiency/h0/ircot.py",
+      "harness": "rsi_efficiency/h0/ircot.py",
+      "official_entrypoint": "IRCoT chat-v2 and HotpotQA exact match",
+      "upstream": [
+        "harnesses/ircot",
+        "benchmarks/hotpotqa",
+        "methods/aflow"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/HQA/evolve.jsonl",
+        "selection": "manifests/frozen/v3/HQA/selection.jsonl",
+        "test": "manifests/frozen/v3/HQA/test.jsonl"
+      },
+      "formal_config": "configs/aflow/HQA/template/operator.json"
+    },
+    "HarnessMM/ALF": {
+      "method_source": "rsi_efficiency/methods/harnessmm/search.py",
+      "h0_source": "rsi_efficiency/h0/adaplanner.py",
+      "harness": "rsi_efficiency/h0/adaplanner.py",
+      "official_entrypoint": "AdaPlanner with bound TextWorld actions, terminal 50th action and official won scoring",
+      "upstream": [
+        "harnesses/adaplanner",
+        "benchmarks/alfworld",
+        "methods/harnessmm"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/ALF/evolve.jsonl",
+        "selection": "manifests/frozen/v3/ALF/selection.jsonl",
+        "test": "manifests/frozen/v3/ALF/test.jsonl"
+      },
+      "formal_config": "configs/harnessmm.json"
+    },
+    "HarnessMM/TAU": {
+      "method_source": "rsi_efficiency/methods/harnessmm/search.py",
+      "h0_source": "rsi_efficiency/h0/tau.py",
+      "harness": "rsi_efficiency/h0/tau.py",
+      "official_entrypoint": "τ²-Bench text LLMAgent and native reward_basis",
+      "upstream": [
+        "benchmarks/tau2-bench",
+        "methods/harnessmm"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/TAU/evolve.jsonl",
+        "selection": "manifests/frozen/v3/TAU/selection.jsonl",
+        "test": "manifests/frozen/v3/TAU/test.jsonl"
+      },
+      "formal_config": "configs/harnessmm.json",
+      "port": "Native TAU callbacks, visible domain policy and grouped population token routing"
+    },
+    "HarnessMM/APP": {
+      "method_source": "rsi_efficiency/methods/harnessmm/search.py",
+      "h0_source": "rsi_efficiency/h0/appworld.py",
+      "harness": "rsi_efficiency/h0/appworld.py",
+      "official_entrypoint": "AppWorld ReCoMa ReAct and official TestTracker",
+      "upstream": [
+        "benchmarks/appworld",
+        "harnesses/recoma",
+        "methods/harnessmm"
+      ],
+      "assignments": {
+        "evolve": "manifests/frozen/v3/APP/evolve.jsonl",
+        "selection": "manifests/frozen/v3/APP/selection.jsonl",
+        "test": "manifests/frozen/v3/APP/test.jsonl"
+      },
+      "formal_config": "configs/harnessmm.json"
+    }
+  }
+}

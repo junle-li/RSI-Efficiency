@@ -1,0 +1,26 @@
+HarnessMM
+Copyright 2026 PhiAgent-0 contributors
+
+This repository extracts the HarnessMM implementation from the PhiAgent research
+workspace maintained by Yuhua Jiang. The Python package is named harnessmm;
+legacy phiagent imports and original protocol identifiers remain supported.
+Deployment paths and hostnames
+were replaced with placeholders for this public release.
+
+The project source retains its Apache License, Version 2.0 terms. Upstream
+agent runtimes, benchmarks, datasets, model weights and separately installed
+dependencies are governed by their respective licenses and access terms.
+No upstream model weights, benchmark datasets or native runtime checkouts are
+redistributed in this repository.
+
+Project modifications (2026-11-16): industrial_efficiency_rsi.py compares complete
+TASK ledger known-token lower bounds with explicit unknown-cost provenance,
+while retaining native execution, quality, support and safety requirements.
+This is a project policy extension, not unmodified upstream HarnessMM.
+
+Project native-v2 modifications (2026-11-16): js/cot_jev.mjs raises the v6
+complete evidence-state bound from 64 KiB to 2 MiB, exports schema validation
+and reports explicit capacity/exhaustion rejections. js/sar_v2.mjs is unchanged.
+The local bridge restricts selection to deterministic single eligible actions,
+checks native schema support, and separates logical callbacks from requests.
+See reports/hmm/official-patches-v2.json and REPAIR-v2.md.
